@@ -1,8 +1,9 @@
-# EU rebrand notice
+# flight-software-eu
 
-Rebrand of nasa/fprime (https://github.com/nasa/fprime) for EU private deployments.
+EU rebrand of [nasa/fprime](https://github.com/nasa/fprime), a flight software and embedded systems framework.
 
-- Licence: Apache-2.0. The upstream licence text is kept unchanged in this repo.
-- Upstream copyright and attribution stay in place. No upstream notice was removed.
-- Added here: EU-REBRAND.md and eudeploy/fprime_manifest.py (one small tool, with a self test).
-- The upstream project is not affiliated with this rebrand and does not endorse it.
+- Licence: Apache-2.0. Upstream licence and notices are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: builds flight software from reusable components with command, telemetry and parameter interfaces.
+- What changed: README title, intro and badges; this notice. Flags, formats and public APIs are unchanged.
+- Buyer use case: EU spacecraft and instrument teams need an open flight software core with clear component boundaries.
